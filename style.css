@@ -1,0 +1,327 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+
+    background:
+    radial-gradient(
+        circle at top left,
+        rgba(59,130,246,0.15),
+        transparent 30%
+    ),
+
+    radial-gradient(
+        circle at bottom right,
+        rgba(168,85,247,0.12),
+        transparent 30%
+    ),
+
+    #0f172a;
+
+    color:white;
+
+    line-height:1.7;
+}
+
+/* Hero */
+
+.hero{
+    overflow:hidden;
+
+    height:100vh;
+
+    background:#0f172a;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+
+    width:600px;
+    height:600px;
+
+    background:rgba(59,130,246,0.18);
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    top:-200px;
+    right:-150px;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+
+    width:400px;
+    height:400px;
+
+    background:rgba(168,85,247,0.15);
+
+    border-radius:50%;
+
+    filter:blur(100px);
+
+    bottom:-100px;
+    left:-100px;
+}
+
+.hero-content{
+    z-index:2;
+}
+
+.tag{
+    letter-spacing:3px;
+    color:#93c5fd;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:88px;
+
+    background:linear-gradient(
+        90deg,
+        #60a5fa,
+        #a855f7,
+        #ec4899
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+}
+
+.intro{
+    max-width:700px;
+    font-size:20px;
+
+    margin:auto;
+    margin-top:20px;
+
+    color:#dbeafe;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+
+    padding:20px;
+
+    background:rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(12px);
+
+    position:sticky;
+    top:0;
+
+    border-bottom:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+
+    z-index:100;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+
+    transition:0.3s;
+
+    position:relative;
+}
+
+nav a:hover{
+    color:#60a5fa;
+}
+
+nav a::after{
+    content:"";
+
+    position:absolute;
+
+    width:0;
+    height:2px;
+
+    background:#60a5fa;
+
+    left:0;
+    bottom:-5px;
+
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* Section */
+
+section{
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:80px 10%;
+
+    transition:0.3s;
+}
+
+section:hover{
+    box-shadow:
+    0 0 40px rgba(96,165,250,0.05);
+}
+
+section:nth-child(even){
+    background:rgba(15,23,42,0.45);
+
+    border:1px solid rgba(255,255,255,0.04);
+
+    border-radius:30px;
+
+    backdrop-filter:blur(10px);
+}
+
+/* Titles */
+
+h2{
+    font-size:42px;
+
+    margin-bottom:40px;
+
+    position:relative;
+
+    padding-left:20px;
+}
+
+h2::before{
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    top:10px;
+
+    width:5px;
+    height:35px;
+
+    border-radius:10px;
+
+    background:linear-gradient(
+        #60a5fa,
+        #a855f7
+    );
+}
+
+/* Cards */
+
+.cards{
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+    justify-content:center;
+}
+
+.card{
+    width:300px;
+
+    max-width:400px;
+
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,0.10),
+        rgba(255,255,255,0.03)
+    );
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    padding:30px;
+
+    border-radius:25px;
+
+    backdrop-filter:blur(14px);
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+
+    transition:0.3s;
+
+    text-decoration:none;
+
+    color:white;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.3),
+    0 0 20px rgba(96,165,250,0.15);
+}
+
+.card h3{
+    margin-bottom:15px;
+
+    font-size:24px;
+}
+
+.card p{
+    font-size:15px;
+
+    color:#cbd5e1;
+}
+
+.card span{
+    display:inline-block;
+
+    margin-top:20px;
+
+    color:#93c5fd;
+}
+
+/* Skills */
+
+.skill-list{
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+}
+
+.skill-list span{
+    background:#2563eb;
+
+    padding:12px 22px;
+
+    border-radius:999px;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+
+    padding:40px;
+
+    color:#94a3b8;
+}
